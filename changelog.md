@@ -21,7 +21,7 @@ ____________
 
 ## **НОВЫЙ ВИД YANDEX TOOL 3.2**
 ### Главное окно в тёмной теме
-![alt text](image.png)
+[![alt text](image.png)](https://github.com/xxlebushek-322/Yandex-Tool/blob/c9cefcaef91d97e92eb437bb1854321c566edae0/HwinInfo%20black.png)
 ### Новая панель
 ![alt text](image-1.png)
 ### Главное окно в светлой теме
